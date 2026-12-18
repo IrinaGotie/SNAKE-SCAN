@@ -5,5 +5,26 @@
     "ts": "18.12.2026 19:40",
     "level": "good",
     "count": 0
+  },
+  {
+    "file": "history/scan_20261218_1942.html",
+    "target": "192.168.1.1",
+    "ts": "18.12.2026 19:42",
+    "level": "critical",
+    "count": 6
+  },
+  {
+    "file": "history/scan_20261218_1956.html",
+    "target": "192.168.1.1",
+    "ts": "18.12.2026 19:56",
+    "level": "critical",
+    "count": 6
+  },
+  {
+    "file": "history/scan_20261218_1956.html",
+    "target": "127.0.0.1",
+    "ts": "18.12.2026 19:56",
+    "level": "good",
+    "count": 0
   }
 ]
